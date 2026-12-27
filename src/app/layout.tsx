@@ -1,5 +1,3 @@
-export const runtime = 'edge';
-
 import type { ReactNode } from "react";
 
 import type { Metadata } from "next";
